@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 SRE Interview Master Course (2026)
+# 🚀 SRE Interview Master Course
 
 ### A Practical Roadmap to Master Site Reliability Engineering
 
